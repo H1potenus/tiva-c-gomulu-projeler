@@ -1,0 +1,7 @@
+# Code Composer Studio derleme ciktilari
+Debug/
+Release/
+.launches/
+*.out
+*.map
+*.obj
